@@ -1,0 +1,79 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #181818;
+  color: #eee;
+  padding: 20px;
+}
+
+.content { max-width: 1200px; margin: 0 auto; }
+
+header {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.poster {
+  width: 210px;
+  border-radius: 12px;
+}
+
+.show-info h1 {
+  font-size: 2.5rem;
+  color: #fe704d;
+}
+
+.episodes {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.season {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.season-header {
+  width: 60px;
+  height: 60px;
+  background: #fe704d;
+  color: black;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 1.3rem;
+}
+
+.episodes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.episode {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  border-radius: 50%;
+  color: white;
+}
+
+/* Colores por rating */
+.rating-0 { background: #2b0a27; }
+.rating-1 { background: #451010; }
+.rating-2 { background: #922323; }
+.rating-3, .rating-4, .rating-5 { background: #c53030; }
+.rating-6 { background: #dd6b20; }
+.rating-7 { background: #f6e05e; color: #333; }
+.rating-8 { background: #48bb78; }
+.rating-9 { background: #2f855a; }
+.rating-10 { background: #4CAF50; }
